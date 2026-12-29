@@ -7,4 +7,5 @@ const response = await fetch('https://pninefive-import-fixture.vercel.app/api/he
 })
 assert.equal(response.status, 200)
 assert.deepEqual(await response.json(), { ok: true })
-console.log('Production health check passed')
+assert.match(response.headers.get('x-pninefive-build') ?? '', /^[a-f0-9]{64}$/)
+console.log('Production health and build header passed')
