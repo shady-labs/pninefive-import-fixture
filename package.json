@@ -1,0 +1,14 @@
+{
+  "name": "pninefive-synthetic-test",
+  "private": true,
+  "dependencies": {
+    "next": "16",
+    "react": "19",
+    "react-dom": "19"
+  },
+  "scripts": {
+    "build": "next build --webpack",
+    "start": "next start",
+    "test": "node --test"
+  }
+}
